@@ -1,0 +1,35 @@
+{
+  "name": "joke-on-new-file",
+  "displayName": "Joke on New File",
+  "description": "Плагин вставляет анекдот в новый файл",
+  "version": "0.0.1",
+  "publisher": "ZzzKATANA",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "*"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "extension.showProjectStats",
+        "title": "Показать статистику проекта"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/node": "^24.9.1",
+    "@types/vscode": "^1.90.0",
+    "typescript": "^5.0.0"
+  }
+}
